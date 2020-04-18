@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.js": "./build/main.bc391086.js",
+    "runtime-main.js": "./build/bundle.39a4c501.js",
+    "build/2.e510bd60.js": "./build/2.e510bd60.js",
+    "build/2.e510bd60.js.LICENSE.txt": "./build/2.e510bd60.js.LICENSE.txt",
+    "index.html": "./index.html",
+    "precache-manifest.245000a67c3b016c27fcff3784e0a50e.js": "./precache-manifest.245000a67c3b016c27fcff3784e0a50e.js",
+    "service-worker.js": "./service-worker.js"
+  },
+  "entrypoints": [
+    "build/bundle.39a4c501.js",
+    "build/2.e510bd60.js",
+    "build/main.bc391086.js"
+  ]
+}
